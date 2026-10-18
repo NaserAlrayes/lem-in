@@ -20,7 +20,7 @@ type Colony struct {
 
 func fail(msg string) error {
 	_ = msg // the reason is kept in the code for readability only
-	return errors.New("ERROR: invalid data format" + msg)
+	return errors.New("ERROR: invalid data format, " + msg)
 }
 
 // ParseColony reads the file line by line and validates it.
