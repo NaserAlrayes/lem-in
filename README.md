@@ -64,9 +64,4 @@ lem-in/
 └── examples/       sample input
 ```
 
-## Authors
-
-- **Naser Alrayes** (nalrayes)
-- **Khalid Albuainain** (kalbuain)
-
 Built at [Reboot01](https://reboot01.com) in Bahrain, part of the 01 Edu curriculum.
